@@ -7,5 +7,5 @@ Software engineer — AI & data. I build .NET and web business applications at G
 **Stack:** Python · SQL · TypeScript · C# / .NET · FastAPI · Vue 3 · React · Neo4j · PostgreSQL + pgvector · Docker
 
 - Portfolio: [lucmelayedev.vercel.app](https://lucmelayedev.vercel.app)
-- LinkedIn: [linkedin.com/in/luc-melaye](https://www.linkedin.com/in/luc-melaye/)
+- LinkedIn: [linkedin.com/in/lucmelaye](https://www.linkedin.com/in/lucmelaye/)
 - Resume (PDF): [English](https://lucmelayedev.vercel.app/cv-luc-melaye.en.pdf) · [Français](https://lucmelayedev.vercel.app/cv-luc-melaye.fr.pdf) · [Português](https://lucmelayedev.vercel.app/cv-luc-melaye.ptBR.pdf)
